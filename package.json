@@ -1,10 +1,11 @@
 {
-  "name": "apt-mcp-server",
+  "name": "@iflow-mcp/gdmacmillan-apt-mcp-server",
   "version": "1.0.0",
   "description": "A FastMCP server for controlling apt package manager on Linux via MCP tools.",
   "main": "dist/index.js",
+  "type": "module",
   "bin": {
-    "apt-mcp-server": "./dist/index.js"
+    "iflow-mcp-gdmacmillan-apt-mcp-server": "./dist/index.js"
   },
   "scripts": {
     "build": "tsc",
